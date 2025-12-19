@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>{{ object.title }}</h1>
+<p>{{ object.text }}</p>
+
+{% if object.rasm %}
+    <img src="{{ object.rasm.url }}" alt="Rasm bor">
+{% endif %}
+
+{% endblock content %}
